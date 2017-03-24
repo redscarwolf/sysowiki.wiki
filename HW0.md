@@ -1,4 +1,4 @@
 # HW0
 
-+ [Git einrichten]()
-+ [sed Befehl]()
++ [Git einrichten](https://github.com/redscarwolf/syso-ss17-grp3/wiki/Git-einrichten)
++ [sed Befehl](https://github.com/redscarwolf/syso-ss17-grp3/wiki/sed)
