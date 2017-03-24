@@ -1,11 +1,10 @@
 # Git einrichten
 
+## Generierung des SSH-Keys und Eintragung dessen auf ihrem Github Profil
 * [Anleitung gitHub](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
-# Generierung des SSH-Keys und Eintragung dessen auf ihrem Github Profil
 
-
-## Vorbereiten der Git-shell auf Windows um SSH zu verwenden
+## Vorbereiten der Git-shell auf **Windows** um SSH zu verwenden
 * fals nicht konfiguriert nach [github Auto-launchning](https://help.github.com/articles/working-with-ssh-key-passphrases/) ist folgendes händisch einzugeben um ssh verwenden zu können.
 
 1. ssh-agent starten
