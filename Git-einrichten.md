@@ -1,5 +1,7 @@
 # Git einrichten
 
+* [Anleitung gitHub](https://help.github.com/articles/connecting-to-github-with-ssh/)
+
 # Generierung des SSH-Keys und Eintragung dessen auf ihrem Github Profil
 
 
